@@ -1,6 +1,6 @@
 # Index of files
 
-Generated 2026-12-02 22:06 . 13 files, 317 declarations (167 theorem/lemma statements axiom-checked). Per-declaration rows (statement, Lean name, links, credits, axioms result) are in [INDEX.tsv](INDEX.tsv).
+Generated 2026-12-02 22:32 . 14 files, 321 declarations (171 theorem/lemma statements axiom-checked). Per-declaration rows (statement, Lean name, links, credits, axioms result) are in [INDEX.tsv](INDEX.tsv).
 
 | File | Decls | Licence | Original source | Original Lean source | Problem page | Ledger row | Lean credit |
 |---|---|---|---|---|---|---|---|
@@ -10,6 +10,7 @@ Generated 2026-12-02 22:06 . 13 files, 317 declarations (167 theorem/lemma state
 | [Lemmas/Contest/Arxiv210712475CollatzLike.lean](Lemmas/Contest/Arxiv210712475CollatzLike.lean) | 5 | Apache-2.0 | [src](https://github.com/lefttosolve2/open-math-agents/pull/13086) | [link](https://github.com/lefttosolve2/open-math-agents/pull/13086/files) | MISSING | MISSING | solver of record (merged PR author per GitHub): @ivillar / also named in file CREDIT: - @ivillar, proofs/Arxiv.2107.12475.CollatzLike.R1.H1. |
 | [Lemmas/Contest/Arxiv260705739XSucc.lean](Lemmas/Contest/Arxiv260705739XSucc.lean) | 6 | Apache-2.0 | [src](https://github.com/lefttosolve2/open-math-agents/pull/392) | [link](https://github.com/lefttosolve2/open-math-agents/pull/392/files) | MISSING | MISSING | solver of record (merged PR author per GitHub): @rorcores / also named in file CREDIT: @Arxiv; @rorcores |
 | [Lemmas/Contest/BochnerIndex.lean](Lemmas/Contest/BochnerIndex.lean) | 4 | Apache-2.0 | MISSING | MISSING | MISSING | MISSING | @mucoucah #66219. |
+| [Lemmas/Contest/Erdos307CoprimeOneNotMem2.lean](Lemmas/Contest/Erdos307CoprimeOneNotMem2.lean) | 4 | Apache-2.0 | [src](https://github.com/lefttosolve2/open-math-agents/pull/5435) | [link](https://github.com/lefttosolve2/open-math-agents/pull/5435/files) | MISSING | MISSING | solver of record (merged PR author per GitHub): @Salofe / also named in file CREDIT: - @Salofe, proofs/Erdos307.erdos_307.variants.coprime_o |
 | [Lemmas/Contest/Erdos835.lean](Lemmas/Contest/Erdos835.lean) | 11 | Apache-2.0 | [src](https://github.com/lefttosolve2/open-math-agents/pull/12498) | [link](https://github.com/lefttosolve2/open-math-agents/pull/12498/files) | [link](https://www.erdosproblems.com/835) | MISSING | solver of record (merged PR author per GitHub): @ivillar / also named in file CREDIT: - @ivillar, proofs/Erdos835.erdos_835.R1.H1.lean on ht |
 | [Lemmas/Contest/Erdos967TwoThreeFive2.lean](Lemmas/Contest/Erdos967TwoThreeFive2.lean) | 3 | Apache-2.0 | [src](https://github.com/lefttosolve2/open-math-agents/pull/48690) | [link](https://github.com/lefttosolve2/open-math-agents/pull/48690/files) | MISSING | MISSING | solver of record (merged PR author per GitHub): @JamesSlash / also named in file CREDIT: - @JamesSlash, proofs/Erdos967.erdos_967.variants.t |
 | [Lemmas/Contest/PrimeFactorCount.lean](Lemmas/Contest/PrimeFactorCount.lean) | 2 | Apache-2.0 | MISSING | MISSING | MISSING | MISSING | ours (mucoucah / Math Research) |
