@@ -7,6 +7,7 @@ This is **not a Mathlib PR** and not an official source of truth for anyone's pr
 ## What is in it
 - 121 Lean files, 4742 declarations (1881 theorem/lemma statements individually axiom-checked). See [INDEX.md](INDEX.md) (per file) and [INDEX.tsv](INDEX.tsv) (per declaration, with statement, Lean name, links, credits, licence, axioms result).
 - What was left out, and why: [EXCLUDED.md](EXCLUDED.md).
+- A sourced catalog of who solved what on Left to Solve and related tracked problems: [solved-index/](solved-index/). Official Erdős 142 and 170 remain open. openai/math is credited for the 142 lower-variant formalization; our role there is the Lean 4.35 port and packaging only. This catalog is a table of pointers, not a Lean library, and is not covered by the verification policy below.
 
 ## Verification policy
 A file is published only if all of these hold, on the pinned toolchain below:
