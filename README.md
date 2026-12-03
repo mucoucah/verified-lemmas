@@ -5,7 +5,7 @@ A public library of Lean 4 declarations that were machine-checked with **only th
 This is **not a Mathlib PR** and not an official source of truth for anyone's problem status. It is a collection of checked Lean files with their sources, authors and licences, so that results are easier to find and reuse.
 
 ## What is in it
-- 2 Lean files, 160 declarations (54 theorem/lemma statements individually axiom-checked). See [INDEX.md](INDEX.md) (per file) and [INDEX.tsv](INDEX.tsv) (per declaration, with statement, Lean name, links, credits, licence, axioms result).
+- 13 Lean files, 317 declarations (167 theorem/lemma statements individually axiom-checked). See [INDEX.md](INDEX.md) (per file) and [INDEX.tsv](INDEX.tsv) (per declaration, with statement, Lean name, links, credits, licence, axioms result).
 - What was left out, and why: [EXCLUDED.md](EXCLUDED.md).
 
 ## Verification policy
@@ -37,4 +37,4 @@ The repository is licensed under **Apache-2.0** ([LICENSE](LICENSE)). Reasons: m
 ## Updates
 `sync_repo.sh` re-checks the harvest, adds newly verified and licence-cleared declarations, rebuilds, regenerates the index and commits only if the build passes. Previously published files are never deleted silently.
 
-Last generated: 2026-12-02 21:15 .
+Last generated: 2026-12-02 22:06 .
