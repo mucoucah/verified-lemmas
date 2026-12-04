@@ -5,7 +5,7 @@ A public library of Lean 4 declarations that were machine-checked with **only th
 This is **not a Mathlib PR** and not an official source of truth for anyone's problem status. It is a collection of checked Lean files with their sources, authors and licences, so that results are easier to find and reuse.
 
 ## What is in it
-- 121 Lean files, 4742 declarations (1881 theorem/lemma statements individually axiom-checked). See [INDEX.md](INDEX.md) (per file) and [INDEX.tsv](INDEX.tsv) (per declaration, with statement, Lean name, links, credits, licence, axioms result).
+- 127 Lean files, 5431 declarations (2250 theorem/lemma statements individually axiom-checked). See [INDEX.md](INDEX.md) (per file) and [INDEX.tsv](INDEX.tsv) (per declaration, with statement, Lean name, links, credits, licence, axioms result).
 - What was left out, and why: [EXCLUDED.md](EXCLUDED.md).
 - A sourced catalog of who solved what on Left to Solve and related tracked problems: [solved-index/](solved-index/). Official Erdős 142 and 170 remain open. openai/math is credited for the 142 lower-variant formalization; our role there is the Lean 4.35 port and packaging only. This catalog is a table of pointers, not a Lean library, and is not covered by the verification policy below.
 
@@ -38,4 +38,4 @@ The repository is licensed under **Apache-2.0** ([LICENSE](LICENSE)). Reasons: m
 ## Updates
 `sync_repo.sh` re-checks the harvest, adds newly verified and licence-cleared declarations, rebuilds, regenerates the index and commits only if the build passes. Previously published files are never deleted silently.
 
-Last generated: 2026-12-03 00:38 .
+Last generated: 2026-12-04 00:30 .
